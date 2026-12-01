@@ -1,0 +1,344 @@
+{
+  "config": {
+    "titulo": "Mapa del Tesoro",
+    "subtitulo": "Ruta hacia la residencia médica",
+    "max_jugadores": "7",
+    "meta": "20"
+  },
+  "casillas": [
+    {
+      "id": 1,
+      "tipo": "clave",
+      "fase": "Archivo y estructura",
+      "titulo": "Archivo legible por el ATS",
+      "pregunta": "¿Tu hoja de vida es un archivo con texto seleccionable y con un nombre profesional?",
+      "nota": "El ATS convierte el archivo a texto antes de leerlo. Un PDF creado a partir de una foto, un escaneo o una captura de pantalla no contiene texto y el sistema no puede leerlo.",
+      "criterios": [
+        "El archivo es un PDF exportado desde Word o Google Docs, o un .docx, según lo que pida la convocatoria",
+        "Al pasar el cursor por el documento se puede seleccionar y resaltar el texto",
+        "El nombre del archivo incluye tu nombre y apellido (por ejemplo, Nombre_Apellido_HV.pdf)",
+        "No es un escaneo, una foto ni una captura de pantalla"
+      ],
+      "solucion": "Redacta la hoja de vida en Word o Google Docs y expórtala a PDF desde el mismo programa. Evita herramientas de diseño gráfico que guarden el texto como imagen. Nombra el archivo con tu nombre y apellido, sin nombres como \"HV final 2\".",
+      "destino": ""
+    },
+    {
+      "id": 2,
+      "tipo": "clave",
+      "fase": "Archivo y estructura",
+      "titulo": "La convocatoria define el formato",
+      "pregunta": "¿Tu documento cumple el formato y los requisitos que pide la universidad a la que te presentas?",
+      "nota": "Cada universidad publica en su convocatoria el formato, los soportes y las fechas. Las reglas ATS de este tablero aplican cuando el formato es libre; si la universidad entrega un formato propio, se usa ese formato.",
+      "criterios": [
+        "Tienes a la vista la convocatoria vigente de la universidad y de la especialidad",
+        "Si existe un formato o anexo oficial, está diligenciado completo y sin campos vacíos (se escribe \"No aplica\" donde corresponda)",
+        "Si el formato es libre, tu documento sigue las reglas ATS de este tablero",
+        "El tipo de archivo, el peso máximo y la fecha límite de cargue coinciden con lo que pide la convocatoria",
+        "Si la convocatoria exige fotografía, está en el lugar que indica (archivo aparte o campo del formato oficial)"
+      ],
+      "solucion": "Antes de editar, lee la convocatoria completa y anota formato, tipo de archivo, peso máximo, soportes y fecha límite. Si hay un formato oficial, diligéncialo tal como está; no lo reemplaces por tu propio diseño.",
+      "destino": ""
+    },
+    {
+      "id": 3,
+      "tipo": "clave",
+      "fase": "Archivo y estructura",
+      "titulo": "Datos de contacto completos",
+      "pregunta": "¿Tus datos de contacto están completos, escritos como texto y dentro del cuerpo del documento?",
+      "nota": "Muchos ATS no leen el encabezado ni el pie de página. Si tu nombre o tu correo están ahí, el sistema puede registrar tu candidatura sin datos para contactarte.",
+      "criterios": [
+        "Tu nombre completo aparece en la primera línea del documento",
+        "Correo electrónico escrito como texto, con una dirección de apariencia profesional",
+        "Número de celular completo",
+        "Lugar de residencia con departamento y ciudad",
+        "Todos los datos están en el cuerpo del documento, no en el encabezado, el pie de página ni un cuadro de texto"
+      ],
+      "solucion": "Escribe en las primeras líneas, en texto normal: nombre completo, correo, celular, ciudad y departamento. Si agregas LinkedIn, escribe la dirección visible (linkedin.com/in/tunombre). Borra cualquier dato que esté en el encabezado.",
+      "destino": ""
+    },
+    {
+      "id": 4,
+      "tipo": "clave",
+      "fase": "Archivo y estructura",
+      "titulo": "Títulos de sección estándar",
+      "pregunta": "¿Cada sección de tu hoja de vida tiene un título estándar?",
+      "nota": "El ATS ubica cada bloque de información por el título de la sección. Con títulos poco convencionales, como \"Mi recorrido\", la información puede quedar sin clasificar.",
+      "criterios": [
+        "Existe una sección titulada \"Perfil profesional\"",
+        "Existen las secciones \"Formación académica\" y \"Experiencia profesional\"",
+        "Según tu caso, existen \"Formación complementaria\", \"Investigación y publicaciones\", \"Habilidades\" e \"Idiomas\"",
+        "No hay títulos creativos ni frases en lugar del nombre de la sección",
+        "Todos los títulos usan el mismo estilo (tamaño y negrilla)"
+      ],
+      "solucion": "Renombra cada sección con el título estándar y usa el mismo estilo en todas. Orden sugerido: perfil profesional, formación académica, experiencia profesional, formación complementaria, investigación y publicaciones, habilidades e idiomas, salvo que la convocatoria indique otro.",
+      "destino": ""
+    },
+    {
+      "id": 5,
+      "tipo": "clave",
+      "fase": "Archivo y estructura",
+      "titulo": "El perfil profesional",
+      "pregunta": "¿Tu perfil profesional (máximo 7 renglones) cumple los 5 criterios?",
+      "nota": "El perfil es el primer párrafo que se lee y funciona como resumen de tu candidatura. Se escribe con la fórmula Ser, Hacer y Conocer: quién eres, qué has hecho y qué sabes.",
+      "criterios": [
+        "Describe tu experiencia con cargos concretos (por ejemplo, médico general, médico interno o médico en servicio social)",
+        "Menciona tu formación complementaria (cursos, diplomados, certificaciones)",
+        "Cuenta con experiencia investigativa (semilleros, proyectos, publicaciones o ponencias)",
+        "Nombra habilidades técnicas acordes con la especialidad a la que aspiras",
+        "Nombra competencias blandas acordes con la especialidad a la que aspiras"
+      ],
+      "solucion": "Escribe máximo 7 renglones con la fórmula Ser, Hacer y Conocer. Ser: médico general egresado de tu universidad en el año que corresponda. Hacer: cargos y experiencia clínica con sus tiempos. Conocer: formación complementaria, investigación, habilidades técnicas y competencias blandas. Cierra con la especialidad a la que aspiras.",
+      "destino": ""
+    },
+    {
+      "id": 6,
+      "tipo": "trampa",
+      "fase": "Archivo y estructura",
+      "titulo": "Tablas, columnas y cuadros de texto",
+      "pregunta": "Demuestra que tu documento no usa tablas, columnas ni cuadros de texto para organizar la información.",
+      "nota": "El ATS lee el documento de arriba abajo y de izquierda a derecha. Las tablas, las columnas y los cuadros de texto cambian el orden de lectura o se omiten, y los datos quedan en el campo equivocado.",
+      "criterios": [
+        "El documento tiene una sola columna de principio a fin",
+        "No hay tablas para organizar experiencia, formación o habilidades",
+        "No hay cuadros de texto, barras laterales ni formas superpuestas",
+        "Cada sección va una debajo de otra, en orden de lectura"
+      ],
+      "solucion": "Convierte cada tabla en una sección con título y viñetas, una debajo de otra. Si la universidad entrega un formato oficial con tablas, se diligencia ese formato sin modificarlo.",
+      "destino": ""
+    },
+    {
+      "id": 7,
+      "tipo": "escalera",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Experiencia con cargos y fechas",
+      "pregunta": "¿Cada experiencia indica cargo, institución, ciudad y fechas completas?",
+      "nota": "El ATS usa el cargo para clasificar tu experiencia y las fechas para calcular su duración. Una fecha sin mes o sin fin de periodo impide calcular el tiempo.",
+      "criterios": [
+        "El cargo va primero (por ejemplo, Médico general, Médico interno o Médico en Servicio Social Obligatorio)",
+        "Cada cargo indica institución y ciudad",
+        "Las fechas van con mes y año de inicio y de fin (MM/AAAA – MM/AAAA), o \"Actual\" si continúa",
+        "Las experiencias están ordenadas de la más reciente a la más antigua",
+        "Cada cargo tiene entre 3 y 5 viñetas que describen lo que hiciste"
+      ],
+      "solucion": "Escribe cada experiencia así: cargo, institución, ciudad, fechas (03/2024 – 08/2025) y, debajo, de 3 a 5 viñetas. Ordena de la más reciente a la más antigua.",
+      "destino": 13
+    },
+    {
+      "id": 8,
+      "tipo": "clave",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Formación académica verificable",
+      "pregunta": "¿Tu formación académica incluye título, institución, ciudad y fecha de grado?",
+      "nota": "La formación académica es el dato que el comité verifica contra el acta de grado. Debe coincidir con el documento de soporte.",
+      "criterios": [
+        "El título está escrito tal como aparece en el acta de grado",
+        "Nombre completo de la universidad, sin siglas ni abreviaturas",
+        "Ciudad de la universidad",
+        "Fecha de grado con mes y año (MM/AAAA)",
+        "Promedio acumulado, solo si la convocatoria lo solicita"
+      ],
+      "solucion": "Copia el título y el nombre de la institución del acta de grado. Escribe la fecha de grado con mes y año. Si tus estudios están en curso, escribe \"En curso\" y la fecha estimada de grado.",
+      "destino": ""
+    },
+    {
+      "id": 9,
+      "tipo": "clave",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Formación complementaria",
+      "pregunta": "¿Cada curso de tu formación complementaria indica nombre, institución, intensidad horaria y año?",
+      "nota": "La formación complementaria respalda tus habilidades técnicas. Sin institución, horas y fecha, el comité no puede verificarla ni valorarla.",
+      "criterios": [
+        "Cada curso o diplomado tiene su nombre completo",
+        "Cada uno indica la institución que lo certifica",
+        "Cada uno indica la intensidad horaria o, en certificaciones con vencimiento, su vigencia",
+        "Cada uno indica el año (o mes y año) de realización",
+        "Están ordenados del más reciente al más antiguo y todos tienen certificado"
+      ],
+      "solucion": "Lista cada curso en una línea o viñeta: nombre del curso, institución, número de horas y año. Incluye solo los que puedas soportar con certificado.",
+      "destino": ""
+    },
+    {
+      "id": 10,
+      "tipo": "trampa",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Íconos, barras de nivel y gráficos",
+      "pregunta": "Demuestra que tu documento no usa íconos, barras de nivel ni gráficos en lugar de texto.",
+      "nota": "El ATS solo lee texto. Un ícono de teléfono, una barra de nivel de inglés o una gráfica de habilidades no se interpretan y la información no queda registrada.",
+      "criterios": [
+        "Los datos de contacto se escriben como texto, sin íconos que reemplacen las palabras",
+        "El nivel de idiomas se escribe con palabras y no con barras, círculos o estrellas",
+        "Las habilidades se listan como texto, sin gráficos de porcentaje",
+        "No hay logos, imágenes ni gráficos dentro del cuerpo del documento"
+      ],
+      "solucion": "Reemplaza cada ícono, barra o gráfico por texto. Por ejemplo: \"Inglés: B2, certificado por [institución], 2025\" en lugar de una barra con cuatro de cinco puntos.",
+      "destino": ""
+    },
+    {
+      "id": 11,
+      "tipo": "clave",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Idiomas con nivel y certificación",
+      "pregunta": "¿Tu nivel de idioma está escrito con texto, indicando el nivel y quién lo certifica?",
+      "nota": "Para la institución es importante saber el nivel real del idioma y quién lo certifica. Un nivel sin certificación no se puede verificar.",
+      "criterios": [
+        "Cada idioma está escrito con su nombre",
+        "El nivel se indica con el Marco Común Europeo (A1, A2, B1, B2, C1 o C2)",
+        "Se indica la institución o el examen que certifica el nivel y el año",
+        "Si no tienes certificado, el nivel está marcado como autodeclarado",
+        "No se usan barras, círculos ni estrellas"
+      ],
+      "solucion": "Escribe: idioma, nivel (Marco Común Europeo), institución que certifica y año. Por ejemplo: \"Inglés, B2, nombre del examen o institución, 2025\".",
+      "destino": ""
+    },
+    {
+      "id": 12,
+      "tipo": "clave",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Investigación y publicaciones",
+      "pregunta": "¿Tu experiencia investigativa está en una sección propia y cada producto tiene los datos para verificarlo?",
+      "nota": "La experiencia investigativa se valora cuando se puede verificar. Cada producto debe poder rastrearse por sus autores, título, medio y año.",
+      "criterios": [
+        "Existe una sección titulada \"Investigación y publicaciones\"",
+        "Cada artículo indica autores, título, revista, año y DOI o enlace",
+        "Cada ponencia o póster indica título, evento, ciudad y año",
+        "Cada proyecto o semillero indica tu rol, el grupo o la institución y las fechas",
+        "Cada producto tiene su soporte (certificado, carta o artículo)"
+      ],
+      "solucion": "Lista los productos del más reciente al más antiguo y usa el mismo formato de cita en todos. Escribe tu rol (autor, coautor, ponente o integrante) en cada uno.",
+      "destino": ""
+    },
+    {
+      "id": 13,
+      "tipo": "clave",
+      "fase": "Contenido de la hoja de vida",
+      "titulo": "Habilidades técnicas y competencias blandas",
+      "pregunta": "¿Tus habilidades técnicas y tus competencias blandas están en listas separadas y son acordes con la especialidad?",
+      "nota": "El ATS busca habilidades concretas. Las listas separadas permiten identificar qué sabes hacer y cómo trabajas, y se comparan con lo que pide la especialidad.",
+      "criterios": [
+        "Las habilidades técnicas están en una lista aparte (por ejemplo, manejo de vía aérea, ecografía en el punto de atención, suturas, historia clínica electrónica, software de análisis estadístico)",
+        "Las competencias blandas están en otra lista (por ejemplo, trabajo en equipo, comunicación con el paciente, liderazgo en guardias)",
+        "Cada habilidad es concreta, no una frase general",
+        "Cada habilidad tiene respaldo en tu experiencia, formación o investigación",
+        "Las listas coinciden con lo que requiere la especialidad a la que aspiras"
+      ],
+      "solucion": "Crea dos listas con viñetas simples: Habilidades técnicas y Competencias blandas. Incluye solo las que puedas demostrar con un ejemplo de tu experiencia.",
+      "destino": ""
+    },
+    {
+      "id": 14,
+      "tipo": "trampa",
+      "fase": "Redacción y revisión",
+      "titulo": "Fechas inconsistentes y siglas sin explicar",
+      "pregunta": "Demuestra que tus fechas tienen un solo formato y que cada sigla está escrita completa al menos una vez.",
+      "nota": "El ATS calcula la duración de cada experiencia con las fechas. Si mezclas formatos, la información se interpreta mal. Si solo escribes la sigla, una búsqueda por el nombre completo no te encuentra.",
+      "criterios": [
+        "Todas las fechas usan el mismo formato (MM/AAAA)",
+        "No hay fechas sin mes o sin año",
+        "No se usan expresiones como \"primer semestre\" o \"verano\" en lugar del mes",
+        "Cada sigla aparece con su nombre completo la primera vez (por ejemplo, Unidad de Cuidados Intensivos (UCI))"
+      ],
+      "solucion": "Elige MM/AAAA y úsalo en todo el documento. Escribe cada sigla completa la primera vez que aparece, seguida de la sigla entre paréntesis.",
+      "destino": ""
+    },
+    {
+      "id": 15,
+      "tipo": "escalera",
+      "fase": "Redacción y revisión",
+      "titulo": "Palabras clave de la especialidad",
+      "pregunta": "¿Tu documento incluye palabras clave de la especialidad a la que aspiras, usadas en contexto?",
+      "nota": "El ATS compara los términos de tu documento con los de la convocatoria. Las palabras clave sirven cuando están en el perfil, la experiencia y las habilidades, y no cuando se agregan como una lista suelta.",
+      "criterios": [
+        "Revisaste en la convocatoria o en el programa los términos propios de la especialidad",
+        "Esos términos aparecen en el perfil profesional",
+        "Aparecen también en las viñetas de experiencia o en las habilidades",
+        "Los términos son los que realmente dominas; no hay listas de palabras sueltas"
+      ],
+      "solucion": "Lee el programa de la especialidad, identifica sus términos principales y usa los que correspondan a tu experiencia en el perfil, las viñetas y las habilidades.",
+      "destino": 19
+    },
+    {
+      "id": 16,
+      "tipo": "clave",
+      "fase": "Redacción y revisión",
+      "titulo": "Viñetas con verbo de acción y datos medibles",
+      "pregunta": "¿Cada viñeta de experiencia empieza con un verbo de acción y tiene un dato medible?",
+      "nota": "Una viñeta que dice qué hiciste y con qué alcance es más fácil de leer y de encontrar que una frase como \"responsable de\". Los datos medibles muestran el tamaño real de tu trabajo.",
+      "criterios": [
+        "Cada viñeta empieza con un verbo de acción (atendí, realicé, coordiné, participé)",
+        "Ninguna empieza con \"responsable de\", \"encargado de\" ni \"apoyé en\"",
+        "Cada viñeta incluye al menos un dato medible (pacientes por turno, procedimientos, número de guardias, porcentajes)",
+        "Se usan viñetas simples (punto o guion), no símbolos decorativos",
+        "Cada viñeta ocupa máximo 2 renglones"
+      ],
+      "solucion": "Escribe: verbo de acción + qué hiciste + dato medible. Ejemplo de estructura: \"Atendí 25 pacientes por turno en el servicio de urgencias, con 3 turnos por semana\".",
+      "destino": ""
+    },
+    {
+      "id": 17,
+      "tipo": "trampa",
+      "fase": "Redacción y revisión",
+      "titulo": "Fuentes, tamaños y símbolos",
+      "pregunta": "Demuestra que tu documento usa una fuente estándar, tamaños legibles y viñetas sin símbolos decorativos.",
+      "nota": "Las fuentes decorativas y los símbolos especiales pueden aparecer como caracteres ilegibles cuando el ATS convierte el documento a texto.",
+      "criterios": [
+        "Una fuente estándar (Arial, Calibri, Times New Roman, Georgia o Helvetica)",
+        "No más de dos fuentes en todo el documento",
+        "Texto del cuerpo entre 10 y 12 puntos; títulos entre 14 y 16 puntos",
+        "Viñetas simples (punto, círculo o cuadrado), sin flechas ni marcas de verificación",
+        "Sin fondos de color ni texto en colores claros"
+      ],
+      "solucion": "Selecciona todo el documento y aplica una fuente estándar. Revisa el tamaño del cuerpo (10 a 12 puntos) y el de los títulos (14 a 16). Cambia las viñetas decorativas por viñetas simples.",
+      "destino": ""
+    },
+    {
+      "id": 18,
+      "tipo": "clave",
+      "fase": "Redacción y revisión",
+      "titulo": "Extensión y orden cronológico",
+      "pregunta": "¿Tu hoja de vida tiene máximo 2 páginas y su contenido está en orden cronológico inverso?",
+      "nota": "Una hoja de vida de 1 a 2 páginas, con lo más reciente primero, permite que el evaluador y el ATS encuentren lo más relevante sin recorrer todo el documento.",
+      "criterios": [
+        "El documento tiene máximo 2 páginas, o la extensión que fije la convocatoria",
+        "La formación y la experiencia están de la más reciente a la más antigua",
+        "Los márgenes son normales y el texto no está reducido para que quepa",
+        "No hay páginas en blanco ni secciones vacías"
+      ],
+      "solucion": "Elimina lo que no aporte a la residencia (por ejemplo, cursos antiguos sin relación) hasta quedar en 2 páginas, sin reducir la fuente ni los márgenes.",
+      "destino": ""
+    },
+    {
+      "id": 19,
+      "tipo": "clave",
+      "fase": "Redacción y revisión",
+      "titulo": "Soportes legibles y ordenados",
+      "pregunta": "¿Tu PDF de soportes es legible, está ordenado como la hoja de vida y respalda todo lo que declaras?",
+      "nota": "El comité contrasta la hoja de vida con los soportes. Un soporte ilegible o ausente puede hacer que lo declarado no se valore.",
+      "criterios": [
+        "El acta de grado (o el diploma) está legible",
+        "Cada certificado se puede leer completo, con nombre, fecha e institución",
+        "Los soportes siguen el mismo orden de la hoja de vida: formación, experiencia, cursos e investigación",
+        "Todo lo declarado en la hoja de vida tiene su soporte",
+        "Los archivos cumplen el tipo y el peso que pide la convocatoria"
+      ],
+      "solucion": "Arma el PDF de soportes en el mismo orden de tu hoja de vida, revisa página por página que se lea y verifica que no falte ningún certificado de lo que escribiste.",
+      "destino": ""
+    },
+    {
+      "id": 20,
+      "tipo": "clave",
+      "fase": "Prueba final",
+      "titulo": "Prueba final de lectura",
+      "pregunta": "¿Tu hoja de vida conserva su orden y sus datos al copiarla como texto plano?",
+      "nota": "La prueba de copiar y pegar en un bloc de notas muestra cómo queda el texto cuando el ATS lo convierte. Si el orden cambia o faltan datos, hay un elemento de formato que corregir.",
+      "criterios": [
+        "Seleccionas todo el texto del documento, lo copias y lo pegas en un bloc de notas",
+        "Tu nombre y tus datos de contacto aparecen al principio",
+        "Las secciones aparecen en el mismo orden que en el documento",
+        "Cada cargo aparece junto a sus fechas y su institución",
+        "No aparecen símbolos extraños ni texto faltante"
+      ],
+      "solucion": "Pega el texto en el Bloc de notas. Si algo aparece desordenado o falta, revisa si ese bloque está en una tabla, una columna, un cuadro de texto o el encabezado, y corrígelo.",
+      "destino": ""
+    }
+  ]
+}

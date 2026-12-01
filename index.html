@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapa del Tesoro: ruta hacia la residencia médica</title>
+  <meta name="description" content="Juego de mesa virtual para revisar, entre varios jugadores, una hoja de vida en formato ATS para las residencias médicas.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Spectral:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <div id="app">
+
+    <!-- Inicio -->
+    <section id="pantalla-inicio" class="pantalla" hidden>
+      <div class="portada">
+        <p class="sobretitulo">Juego de mesa virtual · 2 a 7 jugadores</p>
+        <h1 class="titulo-juego">Mapa del Tesoro</h1>
+        <p class="subtitulo-juego">Ruta hacia la residencia médica</p>
+        <div class="filete"></div>
+        <p class="lead">Cada casilla trae un criterio de la hoja de vida en formato ATS. Cuando caes en ella, demuestras en pantalla compartida que tu documento lo cumple y los demás jugadores votan.</p>
+
+        <div class="paneles">
+          <form id="form-crear" class="panel" autocomplete="off">
+            <h2>Crear una sala</h2>
+            <label for="crear-nombre">Tu nombre</label>
+            <input id="crear-nombre" name="nombre" maxlength="18" placeholder="Por ejemplo, Camila" required>
+            <button class="boton boton-principal" type="submit">Crear sala</button>
+            <p class="ayuda">Serás el anfitrión: compartes el código con los demás e inicias la partida.</p>
+          </form>
+
+          <form id="form-unirse" class="panel" autocomplete="off">
+            <h2>Unirme a una sala</h2>
+            <label for="unirse-codigo">Código de la sala</label>
+            <input id="unirse-codigo" name="codigo" maxlength="4" placeholder="ABCD" class="entrada-codigo" required>
+            <label for="unirse-nombre">Tu nombre</label>
+            <input id="unirse-nombre" name="nombre" maxlength="18" placeholder="Por ejemplo, Andrés" required>
+            <button class="boton boton-principal" type="submit">Unirme</button>
+          </form>
+        </div>
+
+        <p id="inicio-mensaje" class="mensaje-error" role="alert" hidden></p>
+        <p class="enlaces"><button type="button" class="enlace" data-accion="reglas">Cómo se juega</button><span id="aviso-local" hidden> · Modo de ensayo en este navegador</span></p>
+      </div>
+    </section>
+
+    <!-- Sala de espera -->
+    <section id="pantalla-sala" class="pantalla" hidden>
+      <div class="portada portada-sala">
+        <p class="sobretitulo">Sala de espera</p>
+        <h1 class="titulo-juego titulo-menor">Código de la sala</h1>
+        <div class="codigo-sala" id="sala-codigo" aria-live="polite">----</div>
+        <p class="ayuda">Comparte este código por el chat de Meet o copia el enlace de invitación.</p>
+        <div class="fila-botones">
+          <button type="button" class="boton boton-secundario" data-accion="copiar-enlace">Copiar enlace de invitación</button>
+          <button type="button" class="boton boton-secundario" data-accion="reglas">Cómo se juega</button>
+        </div>
+        <h2 class="subtitulo-seccion">Jugadores (<span id="sala-cuenta">1</span> de 7)</h2>
+        <ul id="sala-jugadores" class="lista-jugadores"></ul>
+        <div class="fila-botones">
+          <button type="button" id="boton-iniciar" class="boton boton-principal" data-accion="iniciar">Iniciar partida</button>
+          <button type="button" class="boton boton-peligro" data-accion="salir">Salir de la sala</button>
+        </div>
+        <p id="sala-espera" class="ayuda" hidden>Esperando a que el anfitrión inicie la partida.</p>
+        <p id="sala-mensaje" class="mensaje-error" role="alert" hidden></p>
+      </div>
+    </section>
+
+    <!-- Juego -->
+    <section id="pantalla-juego" class="pantalla pantalla-juego" hidden>
+      <div class="zona-tablero">
+        <div id="tablero" class="tablero" aria-label="Tablero del juego"></div>
+      </div>
+      <div id="jugadores" class="jugadores" aria-label="Jugadores"></div>
+      <div class="barra" id="barra">
+        <button id="dado" class="dado" type="button" aria-label="Lanzar el dado" disabled></button>
+        <div class="barra-estado">
+          <div class="barra-etiqueta" id="barra-etiqueta"></div>
+          <div class="barra-texto" id="barra-texto"></div>
+        </div>
+        <div class="barra-derecha">
+          <div class="avance">
+            <span class="avance-etiqueta">Avance</span>
+            <span class="avance-valor" id="avance-valor"></span>
+          </div>
+          <div class="barra-botones">
+            <button type="button" class="boton-barra" id="boton-tarjeta" data-accion="ver-tarjeta" hidden>Ver tarjeta</button>
+            <button type="button" class="boton-barra" data-accion="reglas">Reglas</button>
+            <button type="button" class="boton-barra" id="boton-saltar" data-accion="saltar" hidden>Saltar turno</button>
+            <button type="button" class="boton-barra boton-barra-peligro" id="boton-terminar" data-accion="terminar" hidden>Terminar</button>
+          </div>
+        </div>
+      </div>
+      <p id="aviso-conexion" class="aviso-conexion" hidden>Reconectando con el servidor...</p>
+    </section>
+
+    <!-- Fin -->
+    <section id="pantalla-fin" class="pantalla" hidden>
+      <div class="portada portada-fin" id="fin-contenido"></div>
+    </section>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/motor.js"></script>
+  <script src="js/servidor.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/tablero.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
