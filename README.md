@@ -55,7 +55,7 @@ window.CONFIG = {
 1. Sube los cambios a la rama `main`.
 2. En el repositorio ve a **Settings > Pages**.
 3. En "Build and deployment" elige **Deploy from a branch**, rama `main`, carpeta `/ (root)`.
-4. La página queda en `https://xx0and0xx.github.io/inoovaci-n/`.
+4. La página queda en `https://xx0and0xx.github.io/Inoovaci-n/`.
 
 ### 4. Jugar
 
