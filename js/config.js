@@ -9,6 +9,6 @@
  * También puedes probar otra API sin editar este archivo con ?api=URL en la dirección.
  */
 window.CONFIG = {
-  API_URL: '',
+  API_URL: 'https://script.google.com/macros/s/AKfycbwZ9q4kN5wZzKOtO4oUxayi7qvYjbPhsJSIOzwNJbklaozoOj-HUm9L67QUhfLWnF8Iqw/exec',
   INTERVALO_SONDEO_MS: 2000
 };
